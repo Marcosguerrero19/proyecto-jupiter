@@ -12,7 +12,7 @@
 
 Análisis de precios, surtido y marca propia de Mercadona frente a Carrefour, Dia y Consum, con **70.285 precios** de **59.896 productos**. Proyecto en equipo de cuatro personas del Máster en Data Analytics de PontIA.
 
-![Dashboard: página Precio](images/3.png)
+![Dashboard: página Inicio](images/1.png)
 
 ---
 
@@ -101,9 +101,7 @@ Informe interactivo en Power BI, con botones de navegación y tooltips de detall
 
 ### Inicio
 
-![Página Inicio](images/1.png)
-
-La pregunta del caso, las cifras del proyecto y el acceso a cada bloque.
+La pregunta del caso, las cifras del proyecto y el acceso a cada bloque. Es la captura del principio.
 
 ### Datos y metodología: ¿son fiables para comparar?
 
@@ -117,7 +115,9 @@ Los tooltips amplían cada cifra. Este explica el 12,6 %: cuántos precios subie
 
 ### Precio: ¿es Mercadona más cara?
 
-El índice de cada competidor, con filtros por cadena y unidad y detalle por categoría. Es la captura del principio.
+![Página Precio](images/3.png)
+
+El índice de cada competidor, con filtros por cadena y unidad y detalle por categoría.
 
 ### Surtido y marca propia: ¿ofrece menos?
 
